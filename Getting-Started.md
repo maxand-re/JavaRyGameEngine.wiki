@@ -7,9 +7,8 @@ Engine engine = new Engine("Game Frame Title", 1000, 1000);
 The first setting to set is the game frame title, </br>
 the second and third settings are the width and the height. </br> </br>
 
-Now to create a scene to the program to run on. You must create two variable the scene manager and the scene builder:
+Now to create a scene to the program to run on. You must create one variable the scene builder:
 ```java
-SceneManager sm = engine.getSceneManager();
 SceneBuilder sb = engine.getSceneBuilder();
 ```
 We get the scene manager and the scene builder from the engine you just created. </br> </br>
@@ -76,7 +75,7 @@ splashScreenScene.addGameObject(splashScreen, 0);
 and with that we create the scene for the splash screen </br>
 now we must add the scene to the frame of the game
 ```java
-sm.addScene(splashScreenScene);
+SceneManager.addScene(splashScreenScene);
 ```
 that will add the scene to the screen </br>
 and now you just need to init the engine by doing
@@ -84,5 +83,3 @@ and now you just need to init the engine by doing
 engine.init();
 ```
 and that working you have now a basic game
-
-PAGE NO REVIEWED BY RYFAXYNETTE
